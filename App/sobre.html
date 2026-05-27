@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre — SOS Digital</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">!</div>SOS<span>Digital</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="protocolo.html">Protocolos</a>
+      <a href="links.html">Links Rápidos</a>
+      <a href="sobre.html" class="active">Sobre</a>
+    </div>
+    <a href="protocolo.html" class="nav-cta">Iniciar Protocolo</a>
+    <button class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html" onclick="toggleMenu()">Início</a>
+  <a href="protocolo.html" onclick="toggleMenu()">Protocolos</a>
+  <a href="links.html" onclick="toggleMenu()">Links Rápidos</a>
+  <a href="sobre.html" onclick="toggleMenu()">Sobre</a>
+</div>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container">
+    <div class="tag">ℹ️ Sobre o projeto</div>
+    <h1 class="title-display">SOS<em> Digital</em></h1>
+    <p class="section-lead">Conheça o projeto, a motivação e a tecnologia por trás desta plataforma de emergência digital.</p>
+  </div>
+</div>
+
+<!-- MAIN ABOUT SECTION -->
+<section class="section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-block reveal">
+        <h3>O Problema</h3>
+        <p>O Brasil registra mais de <strong>11 milhões de roubos e furtos de celulares por ano</strong>. Além do prejuízo imediato do aparelho, as vítimas frequentemente sofrem golpes bancários, clonagem de WhatsApp e vazamento de dados pessoais nas horas seguintes ao crime.</p>
+
+        <h3>Nosso Objetivo</h3>
+        <p>O SOS Digital foi criado para ser um <strong>guia de resposta rápida</strong> — um protocolo digital que orienta vítimas a executar as ações certas nos primeiros minutos após o incidente, minimizando danos financeiros e de privacidade.</p>
+
+        <h3>Público-Alvo</h3>
+        <ul class="feature-list">
+          <li>Qualquer pessoa que teve seu smartphone roubado ou furtado</li>
+          <li>Usuários que desejam se preparar preventivamente para uma emergência digital</li>
+          <li>Familiares e amigos que desejam orientar vítimas em situação de crise</li>
+          <li>Educadores e instituições que trabalham com segurança digital</li>
+        </ul>
+
+        <h3>Importância da Segurança Digital</h3>
+        <p>Em um mundo onde tudo está no celular — banco, e-mail, redes sociais, documentos — o roubo de um smartphone é muito mais do que a perda de um aparelho. É uma <strong>emergência de dados pessoais</strong> que exige resposta imediata e organizada.</p>
+      </div>
+
+      <div class="tech-panel reveal">
+        <div class="tech-panel-title">Tecnologias utilizadas</div>
+        <div class="tech-badge"><div class="tech-dot"></div> HTML5 — Estrutura semântica moderna</div>
+        <div class="tech-badge"><div class="tech-dot"></div> CSS3 — Grid, animações &amp; glassmorphism</div>
+        <div class="tech-badge"><div class="tech-dot"></div> JavaScript — Interatividade e scroll reveal</div>
+        <div class="tech-badge"><div class="tech-dot"></div> Google Maps Embed API — Localização de delegacias</div>
+        <div class="tech-badge"><div class="tech-dot"></div> Google Fonts — Tipografia Bebas Neue + Rajdhani</div>
+        <div class="tech-badge"><div class="tech-dot"></div> CSS Variables — Design system consistente</div>
+        <hr class="tech-divider" />
+        <div class="no-backend">🚀 Zero backend necessário</div>
+        <p style="color:var(--muted);font-size:0.875rem;line-height:1.7">100% client-side. Funciona em qualquer hospedagem estática, GitHub Pages ou até direto de um arquivo HTML local. Sem banco de dados, sem servidor.</p>
+      </div>
+
+    </div>
+
+    <!-- FUTURE IMPROVEMENTS -->
+    <div style="margin-top:80px" class="reveal">
+      <div class="tag">Roadmap</div>
+      <h2 class="title-section" style="margin-bottom:8px">Futuras <span>melhorias</span></h2>
+      <p class="section-lead">Funcionalidades planejadas para próximas versões do projeto.</p>
+      <div class="future-grid">
+        <div class="future-item">
+          <span class="future-num">01</span>
+          App mobile nativo com modo offline para acesso sem internet durante a crise
+        </div>
+        <div class="future-item">
+          <span class="future-num">02</span>
+          Notificações push automáticas com lembretes de segurança pós-incidente
+        </div>
+        <div class="future-item">
+          <span class="future-num">03</span>
+          Integração via API com bancos para bloqueio por autenticação biométrica
+        </div>
+        <div class="future-item">
+          <span class="future-num">04</span>
+          Modo pânico: botão de emergência com ativação por voz ou gesto oculto
+        </div>
+        <div class="future-item">
+          <span class="future-num">05</span>
+          Mapa de delegacias físicas por estado com rotas e horários de atendimento
+        </div>
+        <div class="future-item">
+          <span class="future-num">06</span>
+          Suporte multilíngue: Inglês, Espanhol e Português
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo" style="cursor:default;pointer-events:none">
+          <div class="logo-icon">!</div>SOS<span>Digital</span>
+        </div>
+        <p>Protocolo de emergência digital para vítimas de roubo e furto de smartphones. Desenvolvido como projeto escolar.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Navegação</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="protocolo.html">Protocolo de Emergência</a></li>
+          <li><a href="links.html">Links Rápidos</a></li>
+          <li><a href="sobre.html">Sobre o Projeto</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contato</div>
+        <ul class="footer-links">
+          <li><a href="#">contato@sosdigital.com.br</a></li>
+          <li><a href="#">Projeto de Extensão 2026</a></li>
+          <li><a href="#">Equipe SOS Digital</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2025 <span>SOS Digital</span> — Todos os direitos reservados.</div>
+      <div>Feito para a segurança digital brasileira</div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/shared.js"></script>
+</body>
+</html>

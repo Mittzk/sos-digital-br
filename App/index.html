@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOS Digital — Segurança Digital em Emergências</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">!</div>SOS<span>Digital</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Início</a>
+      <a href="protocolo.html">Protocolos</a>
+      <a href="links.html">Links Rápidos</a>
+      <a href="sobre.html">Sobre</a>
+    </div>
+    <a href="protocolo.html" class="nav-cta">Iniciar Protocolo</a>
+    <button class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html" onclick="toggleMenu()">Início</a>
+  <a href="protocolo.html" onclick="toggleMenu()">Protocolos</a>
+  <a href="links.html" onclick="toggleMenu()">Links Rápidos</a>
+  <a href="sobre.html" onclick="toggleMenu()">Sobre</a>
+  <a href="protocolo.html" onclick="toggleMenu()" style="color:var(--blue);font-weight:700">🚨 Iniciar Protocolo</a>
+</div>
+
+<!-- =============================================
+     HERO
+============================================= -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-badge">Segurança Digital em Emergências</div>
+      <h1 class="title-display">Seu celular<br>foi <em>roubado?</em></h1>
+      <p class="hero-subtitle">Saiba exatamente o que fazer nos primeiros minutos para proteger seus dados, contas e informações pessoais antes que seja tarde demais.</p>
+      <div class="hero-actions">
+        <a href="protocolo.html" class="btn-primary"> Iniciar Protocolo</a>
+        <a href="links.html" class="btn-secondary"> Links Rápidos</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-illustration">
+        <div class="orbit orbit-1"><div class="orbit-dot"></div></div>
+        <div class="orbit orbit-2">
+          <div class="orbit-dot" style="background:var(--blue);box-shadow:0 0 10px var(--blue);top:auto;bottom:-5px"></div>
+        </div>
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="phone-row">
+              <div class="phone-dot" style="background:#ff6b6b"></div>
+              <div class="ph-lines"><div class="ph-line"></div><div class="ph-line sm"></div></div>
+            </div>
+            <div class="phone-row">
+              <div class="phone-dot" style="background:var(--blue)"></div>
+              <div class="ph-lines"><div class="ph-line"></div><div class="ph-line sm"></div></div>
+            </div>
+            <div class="phone-row">
+              <div class="phone-dot" style="background:var(--cyan)"></div>
+              <div class="ph-lines"><div class="ph-line"></div><div class="ph-line sm"></div></div>
+            </div>
+            <div style="margin-top:10px;background:linear-gradient(135deg,var(--blue),var(--cyan));border-radius:8px;padding:8px;text-align:center;font-family:var(--font-sub);font-size:0.75rem;font-weight:700;color:var(--bg);letter-spacing:0.06em">
+              🔒 PROTEGIDO
+            </div>
+          </div>
+        </div>
+        <div class="float-badge tr">
+          <span style="font-size:1.1rem">🚨</span>
+          <div><div class="fb-sub">Alerta ativo</div><div>Aja agora</div></div>
+        </div>
+        <div class="float-badge bl">
+          <span style="font-size:1.1rem">✅</span>
+          <div><div class="fb-sub">Status</div><div style="color:var(--cyan)">Contas bloqueadas</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     CARDS
+============================================= -->
+<section class="section">
+  <div class="container">
+    <div class="tag"> Primeiros passos</div>
+    <h2 class="title-section">Protocolo de <span>Emergência</span></h2>
+    <p class="section-lead">Quatro ações críticas que devem ser executadas imediatamente após o roubo ou furto do seu smartphone.</p>
+    <div class="cards-grid">
+      <div class="info-card reveal">
+        <div class="card-icon">🔒</div>
+        <div class="title-sub">Bloqueie contas bancárias</div>
+        <div class="card-desc">Acesse os apps ou a central dos seus bancos imediatamente para suspender transações e proteger seu dinheiro.</div>
+      </div>
+      <div class="info-card reveal" style="transition-delay:.1s">
+        <div class="card-icon">📍</div>
+        <div class="title-sub">Proteja seus dados</div>
+        <div class="card-desc">Encerre sessões remotamente no Google e Apple ID. Altere senhas de e-mail e redes sociais.</div>
+      </div>
+      <div class="info-card reveal" style="transition-delay:.2s">
+        <div class="card-icon">📱</div>
+        <div class="title-sub">Bloqueie o aparelho</div>
+        <div class="card-desc">Use Encontrar Meu Dispositivo para localizar, bloquear ou apagar remotamente todos os dados.</div>
+      </div>
+      <div class="info-card reveal" style="transition-delay:.3s">
+        <div class="card-icon">🚨</div>
+        <div class="title-sub">Registre ocorrência</div>
+        <div class="card-desc">Faça o boletim de ocorrência online ou presencialmente — essencial para acionar seguros e operadoras.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     STATS
+============================================= -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="tag">Dados alarmantes</div>
+    <h2 class="title-section" style="margin-bottom:48px">A dimensão do <span>problema</span></h2>
+    <div class="stats-grid reveal">
+      <div class="stat-item">
+        <div class="stat-num">1.346</div>
+        <div class="stat-label">Roubos por hora no Brasil</div>
+        <div class="stat-sub">segundo dados da FBSP</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">R$2bi</div>
+        <div class="stat-label">Prejuízo financeiro anual</div>
+        <div class="stat-sub">em golpes via celular roubado</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">3min</div>
+        <div class="stat-label">Janela crítica de segurança</div>
+        <div class="stat-sub">para bloquear contas bancárias</div>
+      </div>
+    </div>
+    <div class="alert-banner reveal">
+      <div class="ab-icon">⏱️</div>
+      <div class="ab-body">
+        <div class="title-sub">O tempo é seu maior inimigo</div>
+        <p>Nos primeiros 3 minutos, criminosos já tentam acessar aplicativos bancários usando biometria ou reconhecimento facial antes que a vítima possa reagir. Agir imediatamente faz toda a diferença.</p>
+      </div>
+      <a href="protocolo.html" class="btn-primary" style="flex-shrink:0">Ver protocolo →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo" style="cursor:default;pointer-events:none">
+          <div class="logo-icon">!</div>SOS<span>Digital</span>
+        </div>
+        <p>Protocolo de emergência digital para vítimas de roubo e furto de smartphones. Desenvolvido como projeto escolar.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Navegação</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="protocolo.html">Protocolo de Emergência</a></li>
+          <li><a href="links.html">Links Rápidos</a></li>
+          <li><a href="sobre.html">Sobre o Projeto</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contato</div>
+        <ul class="footer-links">
+          <li><a href="#">contato@sosdigital.com.br</a></li>
+          <li><a href="#">Projeto de Extensão 2026</a></li>
+          <li><a href="#">Equipe SOS Digital</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 <span>SOS Digital</span> — Todos os direitos reservados.</div>
+      <div>Feito para a segurança digital brasileira</div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/shared.js"></script>
+</body>
+</html>
